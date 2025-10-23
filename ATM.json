@@ -1,0 +1,23 @@
+{
+    "1": {
+        "serial": "4388 4488 9953 5544",
+        "password": 8888,
+        "owner": "Alex",
+        "balance": 1,
+        "phone": null
+    },
+    "2": {
+        "serial": "4322 4744 5583 5544",
+        "password": 1009,
+        "owner": "David",
+        "balance": 120000,
+        "phone": null
+    },
+    "3": {
+        "serial": "4455 4554 5003 0044",
+        "password": 8409,
+        "owner": "David",
+        "balance": 95000,
+        "phone": null
+    }
+}
